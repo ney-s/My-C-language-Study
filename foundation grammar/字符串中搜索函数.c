@@ -4,6 +4,10 @@
 // char *strrchr(const char *s, int c)
 // 表示从右往左数
 // 如果返回NULL则表示没有找到
+// strstr 表示在字符串中寻找一个字符的
+// char *strstr(const char *s1, const char *s2)
+// strcasestr  表示在寻找字符过程中忽略大小写
+// char *strcasestr(const char *s1, const char *s2)
 
 #include <stdio.h>
 #include <string.h>
